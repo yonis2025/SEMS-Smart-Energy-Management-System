@@ -1,0 +1,13 @@
+ID,Feature,Status,Evidence
+S01,Registration and authentication,Implemented,Existing source
+S02,Energy reading CRUD,Implemented,Existing source
+S03,Analytics and recommendations,Implemented,Existing source
+S04,Reports and CSV export,Implemented,Existing source
+S05,Users directory and profile CRUD,Implemented,New source
+S06,Unit validation tests,Implemented,Run backend tests
+S07,Cypress E2E,Test pending,Run Cypress
+S08,Cloud deployment and Atlas,Verification pending,Cloud URL and functional tests
+S09,CI/CD branch and merge,Verification pending,Before and after screenshots
+S10,Performance measurement,Pending,Lighthouse report
+S11,EDD v3 and presentation,Pending review,Actual screenshots and team photos
+S12,Team contributions,Pending verification,Actual GitHub commits

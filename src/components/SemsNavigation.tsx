@@ -13,6 +13,8 @@ const navigationItems = [
   { name: "Analytics", href: "/analytics" },
   { name: "Recommendations", href: "/recommendations" },
   { name: "Reports", href: "/reports" },
+  { name: "Users", href: "/users" },
+  { name: "My Profile", href: "/myprofile" },
 ];
 
 export default function SemsNavigation() {
@@ -88,7 +90,7 @@ export default function SemsNavigation() {
         {/* Desktop Navigation */}
         <nav
           aria-label="Main navigation"
-          className="hidden min-w-0 items-center justify-center gap-1 lg:flex"
+          className="hidden min-w-0 items-center justify-center gap-1 xl:flex"
         >
           {navigationItems.map((item) => {
             const active = isActive(item.href);
@@ -115,7 +117,7 @@ export default function SemsNavigation() {
           type="button"
           onClick={handleLogout}
           disabled={loggingOut}
-          className="hidden shrink-0 whitespace-nowrap rounded-full border border-[#0b3453] px-4 py-2.5 text-sm font-semibold text-[#0b3453] transition-colors hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-50 lg:block xl:px-5"
+          className="hidden shrink-0 whitespace-nowrap rounded-full border border-[#0b3453] px-4 py-2.5 text-sm font-semibold text-[#0b3453] transition-colors hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-50 xl:block xl:px-5"
         >
           {loggingOut ? "Signing Out..." : "Sign Out"}
         </button>
@@ -129,7 +131,7 @@ export default function SemsNavigation() {
           }
           aria-expanded={menuOpen}
           aria-controls="sems-mobile-navigation"
-          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-slate-200 text-[#082542] transition-colors hover:bg-slate-50 lg:hidden"
+          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-slate-200 text-[#082542] transition-colors hover:bg-slate-50 xl:hidden"
         >
           {menuOpen ? (
             <svg
@@ -166,7 +168,7 @@ export default function SemsNavigation() {
         <nav
           id="sems-mobile-navigation"
           aria-label="Mobile navigation"
-          className="border-t border-slate-100 bg-white px-4 pb-5 pt-3 shadow-sm sm:px-6 lg:hidden"
+          className="border-t border-slate-100 bg-white px-4 pb-5 pt-3 shadow-sm sm:px-6 xl:hidden"
         >
           <div className="mx-auto flex max-w-7xl flex-col gap-2">
             {navigationItems.map((item) => {
