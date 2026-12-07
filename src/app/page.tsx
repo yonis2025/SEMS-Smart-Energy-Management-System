@@ -291,6 +291,23 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="bg-white px-5 py-16 md:px-10">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="text-3xl font-extrabold text-[#082542]">Explore example energy readings</h2>
+          <p className="mt-3 text-slate-600">Illustrative data only — your actual records are private.</p>
+          <div className="mt-6 grid gap-4 sm:grid-cols-3">
+            {[{ label: "Monday", kwh: 8 }, { label: "Tuesday", kwh: 12 }, { label: "Wednesday", kwh: 10 }].map(reading => (
+              <article key={reading.label} className="rounded-2xl border border-slate-200 bg-[#f4f8fa] p-6">
+                <p className="font-bold text-[#082542]">{reading.label}</p>
+                <p className="mt-3 text-3xl font-extrabold text-[#328c19]">{reading.kwh} kWh</p>
+                <p className="mt-2 text-sm text-slate-600">Estimated cost: ${(reading.kwh * 0.15).toFixed(2)} at $0.15/kWh</p>
+              </article>
+            ))}
+          </div>
+          <Link href="/login" className="mt-6 inline-block rounded-full bg-[#328c19] px-6 py-3 font-bold text-white">Manage my readings</Link>
+        </div>
+      </section>
+
       {/* About / CTA */}
       <section id="about" className="bg-[#062d49] px-5 py-20 text-white md:px-10 lg:px-16">
         <div className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-8 md:flex-row md:items-center">

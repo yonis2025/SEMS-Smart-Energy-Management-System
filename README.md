@@ -46,7 +46,7 @@ npm run dev
 
 Visit <http://localhost:3000>. The API is at <http://localhost:5001/api/health>.
 
-If you use a different backend address, create a `.env.local` at the project root with `NEXT_PUBLIC_API_URL=http://localhost:5001` adjusted to your URL. Restart the Next.js server after changing environment variables.
+If you use a different backend address, create a `.env.local` at the project root with `SEMS_BACKEND_URL=http://localhost:5001` adjusted to your URL. Restart the Next.js server after changing environment variables.
 
 ## Commands
 
@@ -73,4 +73,8 @@ The backend also supports `npm run check` and `npm start` from the `backend` dir
 
 The application stores real user accounts and energy readings in MongoDB. The ZIP **does not** include a database or secret configuration. Set up the database and `.env` before running the backend on a new machine.
 
-For public deployment, configure a secure HTTPS backend, allowed frontend origins, and appropriate cross-site cookie settings. The current configuration is intended for local development.
+For public deployment, configure a secure HTTPS backend, allowed frontend origins, and appropriate cross-site cookie settings. Set SEMS_BACKEND_URL on the frontend host to your HTTPS backend origin; the same-origin proxy forwards the API.
+
+## Part 2
+
+Users and My Profile are available after sign-in. Run `npm --prefix backend test` and `npm run e2e`. See docs/PART2-SUBMISSION.md for deployment and evidence.

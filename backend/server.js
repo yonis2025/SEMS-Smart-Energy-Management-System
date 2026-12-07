@@ -8,6 +8,7 @@ const cookieParser = require("cookie-parser");
 
 const authRoutes = require("./routes/authRoutes");
 const energyRoutes = require("./routes/energyRoutes");
+const userRoutes = require("./routes/userRoutes");
 
 const app = express();
 const PORT = process.env.PORT || 5001;
@@ -25,6 +26,7 @@ app.use(
 
 app.use(express.json({ limit: "10kb" }));
 app.use(cookieParser());
+app.use("/api", (req, res, next) => { res.set("Cache-Control", "no-store"); next(); });
 
 // Home API
 app.get("/", (req, res) => {
@@ -47,6 +49,7 @@ app.use("/api/auth", authRoutes);
 
 // Energy management routes
 app.use("/api/energy", energyRoutes);
+app.use("/api/users", userRoutes);
 
 // Handle unknown API routes
 app.use((req, res) => {
