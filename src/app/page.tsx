@@ -138,7 +138,7 @@ export default function Home() {
             <div className="mt-12 flex flex-wrap gap-x-7 gap-y-3 text-sm text-white/90">
               <span>✓ Simple tracking</span>
               <span>✓ Clear insights</span>
-              <span>✓ Better decisions</span>
+              <span>✓ Smarter energy savings</span>
             </div>
           </div>
 
